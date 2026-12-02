@@ -1,21 +1,17 @@
 {
-  "version": "0.13.9",
+  "version": "0.15.3",
   "channel": "pre-release-nova",
-  "released_at": "2026-11-12",
-  "file": "EXA-v0.13.9-nova",
-  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.13.9/EXA-v0.13.9-nova",
-  "sha256": "33b1b7826f06840abcdf9249512aa261353ea150d674768d46765a2fe08b266c",
-  "size": 91494504,
+  "released_at": "2026-12-01",
+  "file": "EXA-v0.15.3-nova",
+  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.15.3/EXA-v0.15.3-nova",
+  "sha256": "cf2f6175185a0a019bb3c586555187724210c2b48de9c23b3885b67e09adb52b",
+  "size": 91820352,
   "notes": {
     "tr": [
-      "Büyük modeller (3 GB'a kadar STL) USB'den dilimlenebiliyor: dilimleyici yüklemeyi bellek yerine diske alıyor, büyük dosyaya gönderim için yeterli süre tanınıyor.",
-      "Tam ekran katman görünümünde BASE düğmesi: auto-base açıkken plakanın tabanı katmanın yerinde gösteriliyor; taban yoksa seçili ayarlarla çiziliyor.",
-      "Auto-base V2: köşe L işaretleri ve çubuklar tabanda korunuyor."
+      "Baskı sürerken uygulama kapanırsa (servis durdurma, güncelleme ya da firmware sonrası yeniden başlatma) baskının sonu loga yazılıyor; log gönderilemezse hata vermeden bir sonraki senkronda gidiyor. Kapanıştan sonra uygulamaya erişmeye çalışan bir arka plan işi logda [CLOSED] etiketiyle neyi, nereden ve hangi thread'den okuduğunu yazıyor."
     ],
     "en": [
-      "Large models (STL files up to 3 GB) can be sliced from USB: the slicer takes the upload on disk instead of in memory, and a large file gets enough time to be sent.",
-      "BASE button in the full-screen layer view: with the auto base switched on, the plate's base is shown in place of the layer; with none drawn yet, one is drawn with the selected settings.",
-      "Auto base V2 keeps the corner L markers and the bars."
+      "When the application closes during a print (the service stopped, a restart after an update or a firmware write), the print's end is written to its log; a log that cannot be sent then goes up at the next sync instead of raising an error. A background task that reaches for the application after it closed is logged under [CLOSED] with what it read, from where and on which thread."
     ]
   }
 }
