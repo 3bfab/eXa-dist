@@ -1,27 +1,17 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.4",
   "channel": "pre-release",
-  "released_at": "2026-11-16",
-  "file": "EXA-v0.14.0",
-  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.14.0/EXA-v0.14.0",
-  "sha256": "9635d0a32ace27f76cc8c52e7fb72141647451643d8d453e9dfdd8cc7fd89bc3",
-  "size": 152847232,
+  "released_at": "2026-12-03",
+  "file": "EXA-v0.15.4",
+  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.15.4/EXA-v0.15.4",
+  "sha256": "b770ba888e8afd689f2e7708c854b3a1ace10a551ae44399eb03dd5d9bec504c",
+  "size": 153155296,
   "notes": {
     "tr": [
-      "Deneysel: Geliştirici Seçenekleri > Maske Kalibrasyonu. Projektör maskesi makinenin kendi ışığından, LP471BLUE ışık probuyla bölge bölge ölçülerek oluşturuluyor; maskeyle yeniden ölçülüp kontrol ediliyor, gerekirse iyileştiriliyor.",
-      "Geliştirici Seçenekleri > Projektör maskesi: NovaHub'ın varsayılan maskesi ya da kalibre maske seçilebiliyor. Kalibre maske seçim değişince silinmiyor; NovaHub'da maske yoksa maske kapanıyor.",
-      "Dokunmatik X tarafından bırakıldığında da ekran koruyucu dokununca kapanıyor; açan dokunuş altındaki düğmeye basmıyor.",
-      "Oturum açıkken açılışta \"Başlamak için dokun\" ekranı çıkmıyor, doğrudan Ana sayfa geliyor.",
-      "Bakım > Maske indirilemezse uyarı, Sistem > Ayarları güncelle'yi gösteriyor.",
-      "Varsayılan maskeye çevrimdışıyken geçince, makinede saklanan NovaHub maskesi geri konuyor."
+      "Müşteri makinede ilk kez giriş yaptığında NovaHub'dan auto base profilleri geldiyse auto base otomatik açılıyor ve listenin ilk sırasındaki seçiliyor (önceden id'si 1 olan seçiliyordu; liste yeniden yazılınca yanlış profil seçilebiliyor ya da hiçbiri seçilmiyordu). Makine başına bir kez yapılıyor; sonraki girişler operatörün seçimini değiştirmiyor."
     ],
     "en": [
-      "Experimental: Developer options > Mask Calibration. The projector mask is made from the machine's own light, measured region by region with the LP471BLUE light probe, then checked by measuring through it and refined if needed.",
-      "Developer options > Projector mask: NovaHub's default mask or the calibrated one. Switching does not delete the calibrated mask; without a NovaHub mask, the mask is off.",
-      "With the touch panel dropped by X, a touch still closes the screensaver, and the waking touch presses nothing.",
-      "Signed in, the boot goes straight to Home without \"Tap to get started\".",
-      "Maintenance > Mask: a failed download points at System > Update settings.",
-      "Choosing the default mask offline puts back NovaHub's mask kept on the machine."
+      "When a customer signs in on the machine for the first time and NovaHub sent auto base profiles, the auto base is switched on and the first one in the list is selected (it used to be the one with id 1; once the list was rewritten, the wrong profile or none could be selected). Done once per machine; later sign-ins leave the operator's choice alone."
     ]
   }
 }
