@@ -1,21 +1,19 @@
 {
-  "version": "0.16.0",
+  "version": "0.16.1",
   "channel": "pre-release-nova",
-  "released_at": "2026-12-15",
-  "file": "EXA-v0.16.0-nova",
-  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.16.0/EXA-v0.16.0-nova",
-  "sha256": "be777faf4fca7d7c2ae24af24efe7d38276663257f9eb12a27fcbfe352cca004",
-  "size": 91834608,
+  "released_at": "2026-12-16",
+  "file": "EXA-v0.16.1-nova",
+  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.16.1/EXA-v0.16.1-nova",
+  "sha256": "db02ddf15c5cb9c09d5b07e84585b5251808674d9791c469818bd2a5f79aeb19",
+  "size": 91835184,
   "notes": {
     "tr": [
-      "Maske Kalibrasyonu ile prob kullanılarak oluşturulan maske, bilgileriyle birlikte (makine, ölçümü yapan, tarih, ölçüm ve kalite sonucu) NovaHub'a gönderiliyor. Bağlantı koparsa birkaç kez tekrar deneniyor, gitmezse bir sonraki Ayarları Güncelle'de gidiyor. Ekranda gönderildi, bekliyor ya da gönderilemedi bilgisi ve Tekrar Dene butonu var.",
-      "Bakım sayfasında maske açılınca (ve girişte, önceden olduğu gibi) NovaHub'daki makineye ait maske kullanılıyor; yoksa varsayılan maske indiriliyor. İkisi de yoksa \"sağlayıcınızla iletişime geçin\" uyarısı çıkıyor. İndirilen maske kullanılmadan önce kontrol ediliyor.",
-      "Geliştirici Seçenekleri'ndeki Varsayılan / Kalibre maske seçimi kaldırıldı."
+      "Bakım sayfasındaki Maske kutucuğunda hangi maskenin kullanıldığı küçük bir yazıyla görünüyor: Kalibre maske (makinenin kendi maskesi) ya da Yazıcı maskesi (varsayılan maske).",
+      "NovaOS makinelerde masaüstündeki eXaKit Beta / eXaKit Stable düğmeleriyle seçilen kanal artık uygulamanın kendi güncelleme kontrolünde de kullanılıyor; Stable'a alınan bir makineye beta sürüm önerilmiyor."
     ],
     "en": [
-      "The mask made with the probe in Mask Calibration is sent to NovaHub with its details (machine, who measured, date, the measurement and its quality). A dropped connection is retried a few times, and what does not go goes with the next Update Settings. The screen says sent, waiting or failed, with a Retry button.",
-      "Switching the mask on in Maintenance (and signing in, as before) uses the machine's mask on NovaHub, or downloads the default mask when there is none. With neither, it says \"contact your provider\". A downloaded mask is checked before it is used.",
-      "The Default / Calibrated mask choice under Developer options is gone."
+      "The Mask tile in Maintenance says in small print which mask is in use: Calibrated mask (the machine's own) or Printer mask (the default mask).",
+      "On NovaOS machines the channel picked with the eXaKit Beta / eXaKit Stable desktop icons is now also the one the application's own update check follows; a machine put on Stable is not offered a beta build."
     ]
   }
 }
