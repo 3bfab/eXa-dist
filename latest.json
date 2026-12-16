@@ -1,17 +1,21 @@
 {
-  "version": "0.15.4",
+  "version": "0.16.0",
   "channel": "pre-release-nova",
-  "released_at": "2026-12-03",
-  "file": "EXA-v0.15.4-nova",
-  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.15.4/EXA-v0.15.4-nova",
-  "sha256": "3d3866a1cb9a689a718001f439058eee97fb336c3fc896f4c7515c3b054d5d16",
-  "size": 91819440,
+  "released_at": "2026-12-15",
+  "file": "EXA-v0.16.0-nova",
+  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.16.0/EXA-v0.16.0-nova",
+  "sha256": "be777faf4fca7d7c2ae24af24efe7d38276663257f9eb12a27fcbfe352cca004",
+  "size": 91834608,
   "notes": {
     "tr": [
-      "Müşteri makinede ilk kez giriş yaptığında NovaHub'dan auto base profilleri geldiyse auto base otomatik açılıyor ve listenin ilk sırasındaki seçiliyor (önceden id'si 1 olan seçiliyordu; liste yeniden yazılınca yanlış profil seçilebiliyor ya da hiçbiri seçilmiyordu). Makine başına bir kez yapılıyor; sonraki girişler operatörün seçimini değiştirmiyor."
+      "Maske Kalibrasyonu ile prob kullanılarak oluşturulan maske, bilgileriyle birlikte (makine, ölçümü yapan, tarih, ölçüm ve kalite sonucu) NovaHub'a gönderiliyor. Bağlantı koparsa birkaç kez tekrar deneniyor, gitmezse bir sonraki Ayarları Güncelle'de gidiyor. Ekranda gönderildi, bekliyor ya da gönderilemedi bilgisi ve Tekrar Dene butonu var.",
+      "Bakım sayfasında maske açılınca (ve girişte, önceden olduğu gibi) NovaHub'daki makineye ait maske kullanılıyor; yoksa varsayılan maske indiriliyor. İkisi de yoksa \"sağlayıcınızla iletişime geçin\" uyarısı çıkıyor. İndirilen maske kullanılmadan önce kontrol ediliyor.",
+      "Geliştirici Seçenekleri'ndeki Varsayılan / Kalibre maske seçimi kaldırıldı."
     ],
     "en": [
-      "When a customer signs in on the machine for the first time and NovaHub sent auto base profiles, the auto base is switched on and the first one in the list is selected (it used to be the one with id 1; once the list was rewritten, the wrong profile or none could be selected). Done once per machine; later sign-ins leave the operator's choice alone."
+      "The mask made with the probe in Mask Calibration is sent to NovaHub with its details (machine, who measured, date, the measurement and its quality). A dropped connection is retried a few times, and what does not go goes with the next Update Settings. The screen says sent, waiting or failed, with a Retry button.",
+      "Switching the mask on in Maintenance (and signing in, as before) uses the machine's mask on NovaHub, or downloads the default mask when there is none. With neither, it says \"contact your provider\". A downloaded mask is checked before it is used.",
+      "The Default / Calibrated mask choice under Developer options is gone."
     ]
   }
 }
