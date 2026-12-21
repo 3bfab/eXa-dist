@@ -1,17 +1,19 @@
 {
-  "version": "0.15.4",
+  "version": "0.16.1",
   "channel": "pre-release",
-  "released_at": "2026-12-03",
-  "file": "EXA-v0.15.4",
-  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.15.4/EXA-v0.15.4",
-  "sha256": "b770ba888e8afd689f2e7708c854b3a1ace10a551ae44399eb03dd5d9bec504c",
-  "size": 153155296,
+  "released_at": "2026-12-16",
+  "file": "EXA-v0.16.1",
+  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.16.1/EXA-v0.16.1",
+  "sha256": "e20157b11a9401bce448b375dee23d5bb06b49ad6279f19ca6c0be28278ce4a0",
+  "size": 153170864,
   "notes": {
     "tr": [
-      "Müşteri makinede ilk kez giriş yaptığında NovaHub'dan auto base profilleri geldiyse auto base otomatik açılıyor ve listenin ilk sırasındaki seçiliyor (önceden id'si 1 olan seçiliyordu; liste yeniden yazılınca yanlış profil seçilebiliyor ya da hiçbiri seçilmiyordu). Makine başına bir kez yapılıyor; sonraki girişler operatörün seçimini değiştirmiyor."
+      "Bakım sayfasındaki Maske kutucuğunda hangi maskenin kullanıldığı küçük bir yazıyla görünüyor: Kalibre maske (makinenin kendi maskesi) ya da Yazıcı maskesi (varsayılan maske).",
+      "NovaOS makinelerde masaüstündeki eXaKit Beta / eXaKit Stable düğmeleriyle seçilen kanal artık uygulamanın kendi güncelleme kontrolünde de kullanılıyor; Stable'a alınan bir makineye beta sürüm önerilmiyor."
     ],
     "en": [
-      "When a customer signs in on the machine for the first time and NovaHub sent auto base profiles, the auto base is switched on and the first one in the list is selected (it used to be the one with id 1; once the list was rewritten, the wrong profile or none could be selected). Done once per machine; later sign-ins leave the operator's choice alone."
+      "The Mask tile in Maintenance says in small print which mask is in use: Calibrated mask (the machine's own) or Printer mask (the default mask).",
+      "On NovaOS machines the channel picked with the eXaKit Beta / eXaKit Stable desktop icons is now also the one the application's own update check follows; a machine put on Stable is not offered a beta build."
     ]
   }
 }
