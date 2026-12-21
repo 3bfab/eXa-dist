@@ -1,17 +1,19 @@
 {
-  "version": "0.13.7",
+  "version": "0.16.1",
   "channel": "stable",
-  "released_at": "2026-11-11",
-  "file": "EXA-v0.13.7",
-  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.13.7/EXA-v0.13.7",
-  "sha256": "51e3483a53d5a86b4987db1186ac22278ff271726dedb959541461cc3980569f",
-  "size": 152767648,
+  "released_at": "2026-12-16",
+  "file": "EXA-v0.16.1",
+  "url": "https://github.com/3bfab/eXa-dist/releases/download/v0.16.1/EXA-v0.16.1",
+  "sha256": "e20157b11a9401bce448b375dee23d5bb06b49ad6279f19ca6c0be28278ce4a0",
+  "size": 153170864,
   "notes": {
     "tr": [
-      "Makinede ilk kez giriş yapıldığında auto-base açılıyor ve ilk auto-base seçiliyor; sonraki girişler seçimi değiştirmiyor. Auto-base yoksa hiçbir şey değişmiyor."
+      "Bakım sayfasındaki Maske kutucuğunda hangi maskenin kullanıldığı küçük bir yazıyla görünüyor: Kalibre maske (makinenin kendi maskesi) ya da Yazıcı maskesi (varsayılan maske).",
+      "NovaOS makinelerde masaüstündeki eXaKit Beta / eXaKit Stable düğmeleriyle seçilen kanal artık uygulamanın kendi güncelleme kontrolünde de kullanılıyor; Stable'a alınan bir makineye beta sürüm önerilmiyor."
     ],
     "en": [
-      "The first sign-in on a machine switches the auto base on and selects the first auto base; later sign-ins leave the choice alone. With no auto base, nothing changes."
+      "The Mask tile in Maintenance says in small print which mask is in use: Calibrated mask (the machine's own) or Printer mask (the default mask).",
+      "On NovaOS machines the channel picked with the eXaKit Beta / eXaKit Stable desktop icons is now also the one the application's own update check follows; a machine put on Stable is not offered a beta build."
     ]
   }
 }
